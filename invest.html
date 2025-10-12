@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Opportunities - Cinemashares</title>
+    <link rel="stylesheet" href="main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-film"></i>
+                <span>Cinemashares</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="invest.html" class="nav-link active">Invest</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="login.html" class="nav-link">Login</a></li>
+                <li><a href="register.html" class="nav-link btn-primary">Get Started</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="invest-page">
+        <section class="page-header">
+            <div class="container">
+                <h1>Investment Opportunities</h1>
+                <p>Discover and invest in the next generation of groundbreaking films</p>
+            </div>
+        </section>
+
+        <section class="filters-section">
+            <div class="container">
+                <div class="filters">
+                    <div class="filter-group">
+                        <label>Genre</label>
+                        <select class="filter-select">
+                            <option>All Genres</option>
+                            <option>Drama</option>
+                            <option>Comedy</option>
+                            <option>Horror</option>
+                            <option>Sci-Fi</option>
+                            <option>Documentary</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Budget Range</label>
+                        <select class="filter-select">
+                            <option>All Budgets</option>
+                            <option>Under $100K</option>
+                            <option>$100K - $500K</option>
+                            <option>$500K - $1M</option>
+                            <option>Over $1M</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Status</label>
+                        <select class="filter-select">
+                            <option>All Projects</option>
+                            <option>Funding</option>
+                            <option>Pre-Production</option>
+                            <option>In Production</option>
+                            <option>Post-Production</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Sort By</label>
+                        <select class="filter-select">
+                            <option>Most Popular</option>
+                            <option>Newest</option>
+                            <option>Ending Soon</option>
+                            <option>Highest Funded</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="investments-grid">
+            <div class="container">
+                <div class="films-grid">
+                    <div class="film-card featured">
+                        <div class="film-poster">
+                            <img src="https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=400" alt="The Last Frontier">
+                            <div class="film-badge">Featured</div>
+                            <div class="film-overlay">
+                                <button class="btn btn-small" onclick="openInvestModal('last-frontier')">Invest Now</button>
+                            </div>
+                        </div>
+                        <div class="film-info">
+                            <h3>The Last Frontier</h3>
+                            <p class="film-genre">Sci-Fi Drama • 2024</p>
+                            <p class="film-description">A gripping tale of humanity's first colony on Mars and the challenges they face when Earth goes silent.</p>
+                            <div class="film-details">
+                                <div class="detail">
+                                    <span class="label">Director:</span>
+                                    <span class="value">Sarah Chen</span>
+                                </div>
+                                <div class="detail">
+                                    <span class="label">Expected ROI:</span>
+                                    <span class="value">15-25%</span>
+                                </div>
+                            </div>
+                            <div class="film-stats">
+                                <span class="goal">$250,000 Goal</span>
+                                <span class="funded">$195,000 Raised (78%)</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 78%"></div>
+                            </div>
+                            <div class="film-meta">
+                                <span class="investors">234 investors</span>
+                                <span class="time-left">12 days left</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="film-card">
+                        <div class="film-poster">
+                            <img src="https://images.pexels.com/photos/7991225/pexels-photo-7991225.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Urban Legends">
+                            <div class="film-overlay">
+                                <button class="btn btn-small" onclick="openInvestModal('urban-legends')">Invest Now</button>
+                            </div>
+                        </div>
+                        <div class="film-info">
+                            <h3>Urban Legends</h3>
+                            <p class="film-genre">Horror Thriller • 2024</p>
+                            <p class="film-description">Modern urban legends come to life in this psychological horror that blurs the line between myth and reality.</p>
+                            <div class="film-stats">
+                                <span class="goal">$180,000 Goal</span>
+                                <span class="funded">$165,600 Raised (92%)</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 92%"></div>
+                            </div>
+                            <div class="film-meta">
+                                <span class="investors">189 investors</span>
+                                <span class="time-left">5 days left</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="film-card">
+                        <div class="film-poster">
+                            <img src="https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Summer Dreams">
+                            <div class="film-overlay">
+                                <button class="btn btn-small" onclick="openInvestModal('summer-dreams')">Invest Now</button>
+                            </div>
+                        </div>
+                        <div class="film-info">
+                            <h3>Summer Dreams</h3>
+                            <p class="film-genre">Romantic Comedy • 2024</p>
+                            <p class="film-description">A heartwarming story about second chances and finding love in unexpected places during one magical summer.</p>
+                            <div class="film-stats">
+                                <span class="goal">$320,000 Goal</span>
+                                <span class="funded">$144,000 Raised (45%)</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 45%"></div>
+                            </div>
+                            <div class="film-meta">
+                                <span class="investors">156 investors</span>
+                                <span class="time-left">28 days left</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="film-card">
+                        <div class="film-poster">
+                            <img src="https://images.pexels.com/photos/7991225/pexels-photo-7991225.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Echoes of Tomorrow">
+                            <div class="film-overlay">
+                                <button class="btn btn-small" onclick="openInvestModal('echoes-tomorrow')">Invest Now</button>
+                            </div>
+                        </div>
+                        <div class="film-info">
+                            <h3>Echoes of Tomorrow</h3>
+                            <p class="film-genre">Documentary • 2024</p>
+                            <p class="film-description">An exploration of climate change through the eyes of young activists fighting for their future.</p>
+                            <div class="film-stats">
+                                <span class="goal">$150,000 Goal</span>
+                                <span class="funded">$97,500 Raised (65%)</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 65%"></div>
+                            </div>
+                            <div class="film-meta">
+                                <span class="investors">203 investors</span>
+                                <span class="time-left">18 days left</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="film-card">
+                        <div class="film-poster">
+                            <img src="https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Midnight Express">
+                            <div class="film-overlay">
+                                <button class="btn btn-small" onclick="openInvestModal('midnight-express')">Invest Now</button>
+                            </div>
+                        </div>
+                        <div class="film-info">
+                            <h3>Midnight Express</h3>
+                            <p class="film-genre">Action Thriller • 2024</p>
+                            <p class="film-description">A high-octane thriller about a train heist that goes wrong, leaving passengers fighting for survival.</p>
+                            <div class="film-stats">
+                                <span class="goal">$450,000 Goal</span>
+                                <span class="funded">$135,000 Raised (30%)</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 30%"></div>
+                            </div>
+                            <div class="film-meta">
+                                <span class="investors">98 investors</span>
+                                <span class="time-left">35 days left</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="film-card">
+                        <div class="film-poster">
+                            <img src="https://images.pexels.com/photos/7991225/pexels-photo-7991225.jpeg?auto=compress&cs=tinysrgb&w=400" alt="The Artist's Way">
+                            <div class="film-overlay">
+                                <button class="btn btn-small" onclick="openInvestModal('artists-way')">Invest Now</button>
+                            </div>
+                        </div>
+                        <div class="film-info">
+                            <h3>The Artist's Way</h3>
+                            <p class="film-genre">Drama • 2024</p>
+                            <p class="film-description">A struggling painter discovers that success comes with unexpected costs in this introspective character study.</p>
+                            <div class="film-stats">
+                                <span class="goal">$200,000 Goal</span>
+                                <span class="funded">$168,000 Raised (84%)</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 84%"></div>
+                            </div>
+                            <div class="film-meta">
+                                <span class="investors">267 investors</span>
+                                <span class="time-left">8 days left</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="load-more">
+                    <button class="btn btn-secondary">Load More Projects</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Investment Modal -->
+    <div id="investModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Invest in <span id="modalFilmTitle">Film Title</span></h2>
+                <button class="modal-close" onclick="closeInvestModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="investment-options">
+                    <div class="investment-tier">
+                        <h3>Supporter</h3>
+                        <div class="tier-price">$100</div>
+                        <ul class="tier-benefits">
+                            <li>Digital thank you credit</li>
+                            <li>Behind-the-scenes updates</li>
+                            <li>Revenue sharing</li>
+                        </ul>
+                        <button class="btn btn-primary">Select</button>
+                    </div>
+                    <div class="investment-tier featured">
+                        <h3>Producer</h3>
+                        <div class="tier-price">$500</div>
+                        <ul class="tier-benefits">
+                            <li>All Supporter benefits</li>
+                            <li>Producer credit</li>
+                            <li>Premiere invitation</li>
+                            <li>Higher revenue share</li>
+                        </ul>
+                        <button class="btn btn-primary">Select</button>
+                    </div>
+                    <div class="investment-tier">
+                        <h3>Executive</h3>
+                        <div class="tier-price">$1,000+</div>
+                        <ul class="tier-benefits">
+                            <li>All Producer benefits</li>
+                            <li>Executive producer credit</li>
+                            <li>Set visit opportunity</li>
+                            <li>Maximum revenue share</li>
+                        </ul>
+                        <button class="btn btn-primary">Select</button>
+                    </div>
+                </div>
+                <div class="custom-amount">
+                    <label for="customAmount">Or enter custom amount:</label>
+                    <input type="number" id="customAmount" min="100" placeholder="$100 minimum">
+                    <button class="btn btn-primary">Invest Custom Amount</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <i class="fas fa-film"></i>
+                        <span>Cinemashares</span>
+                    </div>
+                    <p>Democratizing film investment and connecting creators with supporters worldwide.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="invest.html">Browse Films</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Risk Disclosure</a></li>
+                        <li><a href="#">Investor Protection</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cinemashares. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "cinemashares",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "http-server . -p 8000 -c-1",
+    "dev": "http-server . -p 8000 -c-1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Movie investment platform",
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}

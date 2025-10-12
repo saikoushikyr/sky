@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Cinemashares</title>
+    <link rel="stylesheet" href="main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-film"></i>
+                <span>Cinemashares</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="invest.html" class="nav-link">Invest</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+                <li class="nav-user">
+                    <div class="user-menu">
+                        <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=100" alt="User" class="user-avatar">
+                        <span class="user-name">John Doe</span>
+                        <i class="fas fa-chevron-down"></i>
+                        <div class="user-dropdown">
+                            <a href="#"><i class="fas fa-user"></i> Profile</a>
+                            <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                            <a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard-page">
+        <div class="dashboard-container">
+            <div class="dashboard-sidebar">
+                <div class="sidebar-menu">
+                    <a href="#" class="menu-item active" data-section="overview">
+                        <i class="fas fa-chart-pie"></i>
+                        <span>Overview</span>
+                    </a>
+                    <a href="#" class="menu-item" data-section="investments">
+                        <i class="fas fa-film"></i>
+                        <span>My Investments</span>
+                    </a>
+                    <a href="#" class="menu-item" data-section="returns">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Returns</span>
+                    </a>
+                    <a href="#" class="menu-item" data-section="watchlist">
+                        <i class="fas fa-bookmark"></i>
+                        <span>Watchlist</span>
+                    </a>
+                    <a href="#" class="menu-item" data-section="profile">
+                        <i class="fas fa-user"></i>
+                        <span>Profile</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="dashboard-content">
+                <!-- Overview Section -->
+                <div id="overview" class="dashboard-section active">
+                    <div class="section-header">
+                        <h1>Welcome back, John!</h1>
+                        <p>Here's your investment portfolio overview</p>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>$12,450</h3>
+                                <p>Total Invested</p>
+                                <span class="stat-change positive">+$2,100 this month</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>$2,890</h3>
+                                <p>Total Returns</p>
+                                <span class="stat-change positive">+23.2% ROI</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-film"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>8</h3>
+                                <p>Active Investments</p>
+                                <span class="stat-change neutral">3 in production</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>5</h3>
+                                <p>Successful Projects</p>
+                                <span class="stat-change positive">2 award winners</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-grid">
+                        <div class="dashboard-card">
+                            <div class="card-header">
+                                <h3>Recent Activity</h3>
+                                <a href="#" class="view-all">View All</a>
+                            </div>
+                            <div class="activity-list">
+                                <div class="activity-item">
+                                    <div class="activity-icon">
+                                        <i class="fas fa-dollar-sign"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <p><strong>Return received</strong> from "The Last Frontier"</p>
+                                        <span class="activity-time">2 hours ago</span>
+                                    </div>
+                                    <div class="activity-amount positive">+$245</div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon">
+                                        <i class="fas fa-film"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <p><strong>New investment</strong> in "Urban Legends"</p>
+                                        <span class="activity-time">1 day ago</span>
+                                    </div>
+                                    <div class="activity-amount">$500</div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon">
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <p><strong>"Summer Dreams"</strong> won Best Comedy at Indie Film Festival</p>
+                                        <span class="activity-time">3 days ago</span>
+                                    </div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon">
+                                        <i class="fas fa-play"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <p><strong>"Midnight Express"</strong> started production</p>
+                                        <span class="activity-time">1 week ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-card">
+                            <div class="card-header">
+                                <h3>Portfolio Performance</h3>
+                                <select class="time-filter">
+                                    <option>Last 6 months</option>
+                                    <option>Last year</option>
+                                    <option>All time</option>
+                                </select>
+                            </div>
+                            <div class="chart-container">
+                                <canvas id="portfolioChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>Top Performing Investments</h3>
+                            <a href="#" class="view-all">View All</a>
+                        </div>
+                        <div class="investments-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Film</th>
+                                        <th>Investment</th>
+                                        <th>Current Value</th>
+                                        <th>ROI</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="film-cell">
+                                                <img src="https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=60" alt="The Last Frontier">
+                                                <span>The Last Frontier</span>
+                                            </div>
+                                        </td>
+                                        <td>$2,000</td>
+                                        <td>$2,680</td>
+                                        <td class="positive">+34%</td>
+                                        <td><span class="status released">Released</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="film-cell">
+                                                <img src="https://images.pexels.com/photos/7991225/pexels-photo-7991225.jpeg?auto=compress&cs=tinysrgb&w=60" alt="Summer Dreams">
+                                                <span>Summer Dreams</span>
+                                            </div>
+                                        </td>
+                                        <td>$1,500</td>
+                                        <td>$1,890</td>
+                                        <td class="positive">+26%</td>
+                                        <td><span class="status released">Released</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="film-cell">
+                                                <img src="https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=60" alt="Urban Legends">
+                                                <span>Urban Legends</span>
+                                            </div>
+                                        </td>
+                                        <td>$1,000</td>
+                                        <td>$1,180</td>
+                                        <td class="positive">+18%</td>
+                                        <td><span class="status production">In Production</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- My Investments Section -->
+                <div id="investments" class="dashboard-section">
+                    <div class="section-header">
+                        <h1>My Investments</h1>
+                        <p>Track all your film investments and their progress</p>
+                    </div>
+
+                    <div class="investments-filters">
+                        <div class="filter-tabs">
+                            <button class="filter-tab active">All (8)</button>
+                            <button class="filter-tab">In Production (3)</button>
+                            <button class="filter-tab">Released (5)</button>
+                        </div>
+                        <div class="filter-controls">
+                            <select class="filter-select">
+                                <option>Sort by: Newest</option>
+                                <option>Sort by: Highest Investment</option>
+                                <option>Sort by: Best Performance</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="investments-grid">
+                        <div class="investment-card">
+                            <div class="investment-poster">
+                                <img src="https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=300" alt="The Last Frontier">
+                                <div class="investment-status">
+                                    <span class="status released">Released</span>
+                                </div>
+                            </div>
+                            <div class="investment-info">
+                                <h3>The Last Frontier</h3>
+                                <p class="investment-genre">Sci-Fi Drama • 2024</p>
+                                <div class="investment-stats">
+                                    <div class="stat">
+                                        <span class="label">Your Investment</span>
+                                        <span class="value">$2,000</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="label">Current Value</span>
+                                        <span class="value positive">$2,680</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="label">ROI</span>
+                                        <span class="value positive">+34%</span>
+                                    </div>
+                                </div>
+                                <div class="investment-progress">
+                                    <div class="progress-info">
+                                        <span>Box Office: $2.4M</span>
+                                        <span>Your Share: $680</span>
+                                    </div>
+                                </div>
+                                <button class="btn btn-secondary btn-small">View Details</button>
+                            </div>
+                        </div>
+
+                        <div class="investment-card">
+                            <div class="investment-poster">
+                                <img src="https://images.pexels.com/photos/7991225/pexels-photo-7991225.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Urban Legends">
+                                <div class="investment-status">
+                                    <span class="status production">In Production</span>
+                                </div>
+                            </div>
+                            <div class="investment-info">
+                                <h3>Urban Legends</h3>
+                                <p class="investment-genre">Horror Thriller • 2024</p>
+                                <div class="investment-stats">
+                                    <div class="stat">
+                                        <span class="label">Your Investment</span>
+                                        <span class="value">$1,000</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="label">Estimated Value</span>
+                                        <span class="value">$1,180</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="label">Projected ROI</span>
+                                        <span class="value positive">+18%</span>
+                                    </div>
+                                </div>
+                                <div class="investment-progress">
+                                    <div class="progress-info">
+                                        <span>Production: 65% Complete</span>
+                                        <span>Release: Q2 2024</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 65%"></div>
+                                    </div>
+                                </div>
+                                <button class="btn btn-secondary btn-small">View Updates</button>
+                            </div>
+                        </div>
+
+                        <!-- More investment cards would go here -->
+                    </div>
+                </div>
+
+                <!-- Other sections would be implemented similarly -->
+                <div id="returns" class="dashboard-section">
+                    <div class="section-header">
+                        <h1>Returns & Earnings</h1>
+                        <p>Track your investment returns and earnings history</p>
+                    </div>
+                    <div class="coming-soon">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Returns Dashboard Coming Soon</h3>
+                        <p>Detailed analytics and earnings tracking will be available here.</p>
+                    </div>
+                </div>
+
+                <div id="watchlist" class="dashboard-section">
+                    <div class="section-header">
+                        <h1>Watchlist</h1>
+                        <p>Films you're interested in investing in</p>
+                    </div>
+                    <div class="coming-soon">
+                        <i class="fas fa-bookmark"></i>
+                        <h3>Watchlist Feature Coming Soon</h3>
+                        <p>Save and track films you're considering for investment.</p>
+                    </div>
+                </div>
+
+                <div id="profile" class="dashboard-section">
+                    <div class="section-header">
+                        <h1>Profile Settings</h1>
+                        <p>Manage your account and investment preferences</p>
+                    </div>
+                    <div class="coming-soon">
+                        <i class="fas fa-user"></i>
+                        <h3>Profile Management Coming Soon</h3>
+                        <p>Update your personal information and investment preferences.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/dashboard.js"></script>
+</body>
+</html>
